@@ -11,13 +11,15 @@
   <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D18.15-6366F1" />
   <img alt="pnpm" src="https://img.shields.io/badge/pnpm-9-7C3AED" />
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-22D3EE" />
+  <img alt="Final Year Project" src="https://img.shields.io/badge/Undergraduate-Final%20Year%20Project-F59E0B" />
 </p>
 
 ---
 
 BotSmith is a low-code platform for building chatbots, RAG assistants and multi-agent workflows. You connect nodes such as LLMs, prompts, memory, vector stores and tools on a visual canvas. Then you test the flow in the built-in chat and serve it through a REST API or an embeddable chat widget.
 
-I built it as my undergraduate final year project, on top of the open-source [Flowise](https://github.com/FlowiseAI/Flowise) project (Apache 2.0).
+> [!NOTE]
+> 🎓 **This is my undergraduate final year project.** I built BotSmith on top of the open-source [Flowise](https://github.com/FlowiseAI/Flowise) project (Apache 2.0). I extended and rebranded it into a complete platform for building and deploying LLM chatbots.
 
 ## Features
 
